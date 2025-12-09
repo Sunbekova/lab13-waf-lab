@@ -1,0 +1,27 @@
+services:
+  app:
+    image: hashicorp/http-echo:latest
+    command: ["-text=hello"]
+    ports:
+      - "5678:5678"
+    networks:
+      - wafnet
+
+  waf:
+    build:
+      context: ./nginx
+      dockerfile: Dockerfile
+    ports:
+      - "8080:80"
+    environment:
+      - MODE=production
+    volumes:
+      - ./nginx/rules:/etc/nginx/modsec_rules:ro
+    depends_on:
+      - app
+    networks:
+      - wafnet
+
+networks:
+  wafnet:
+    driver: bridge

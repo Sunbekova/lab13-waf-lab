@@ -1,0 +1,200 @@
+---tIlmPBs3---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.25.5</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---tIlmPBs3---F--
+HTTP/1.1 403
+Server: nginx/1.25.5
+Date: Tue, 09 Dec 2025 16:46:44 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: keep-alive
+
+---tIlmPBs3---H--
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Rx' with parameter `(\$\(.*\)|`.*`|;.*rm\s|-o|;.*curl|;.*wget)' against variable `REQUEST_URI' (Value: `/?cmd=$(whoami)' ) [file "/etc/nginx/modsec_rules/rules/rce.conf"] [line "1"] [id "1000003"] [rev ""] [msg "Potential command injection detected"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "localhost"] [uri "/"] [unique_id "176529880472.749461"] [ref "o0,9o0,9v10,9o6,9o6,9v4,15"]
+
+---tIlmPBs3---I--
+
+---tIlmPBs3---J--
+
+---tIlmPBs3---Z--
+
+---keFf78fU---A--
+[09/Dec/2025:16:46:44 +0000] 176529880419.521147 192.168.65.1 39000 172.19.0.3 80
+---keFf78fU---B--
+GET /?q=%27%20OR%20%271%27=%271 HTTP/1.1
+Host: localhost:8080
+User-Agent: Go-http-client/1.1
+Accept-Encoding: gzip
+
+---keFf78fU---D--
+
+---keFf78fU---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.25.5</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---keFf78fU---F--
+HTTP/1.1 403
+Server: nginx/1.25.5
+Date: Tue, 09 Dec 2025 16:46:44 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: keep-alive
+
+---keFf78fU---H--
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Rx' with parameter `(\'|\b(union|select|insert|update|delete|drop|or)\b)' against variable `ARGS:q' (Value: `' OR '1'='1' ) [file "/etc/nginx/modsec_rules/rules/sql_injection.conf"] [line "1"] [id "1000001"] [rev ""] [msg "SQL Injection detected (Quotes/Operators)"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "localhost"] [uri "/"] [unique_id "176529880419.521147"] [ref "o0,1o0,1v8,11"]
+
+---keFf78fU---I--
+
+---keFf78fU---J--
+
+---keFf78fU---Z--
+
+---B0MsWV6R---A--
+[09/Dec/2025:16:47:27 +0000] 176529884729.361136 192.168.65.1 38584 172.19.0.3 80
+---B0MsWV6R---B--
+GET /?q=%27%20OR%20%271%27=%271 HTTP/1.1
+Host: localhost:8080
+User-Agent: curl/8.7.1
+Accept: */*
+
+---B0MsWV6R---D--
+
+---B0MsWV6R---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.25.5</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---B0MsWV6R---F--
+HTTP/1.1 403
+Server: nginx/1.25.5
+Date: Tue, 09 Dec 2025 16:47:27 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: keep-alive
+
+---B0MsWV6R---H--
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Rx' with parameter `(\'|\b(union|select|insert|update|delete|drop|or)\b)' against variable `ARGS:q' (Value: `' OR '1'='1' ) [file "/etc/nginx/modsec_rules/rules/sql_injection.conf"] [line "1"] [id "1000001"] [rev ""] [msg "SQL Injection detected (Quotes/Operators)"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "localhost"] [uri "/"] [unique_id "176529884729.361136"] [ref "o0,1o0,1v8,11"]
+
+---B0MsWV6R---I--
+
+---B0MsWV6R---J--
+
+---B0MsWV6R---Z--
+
+---MnhGS6vL---A--
+[09/Dec/2025:16:47:50 +0000] 176529887037.904340 192.168.65.1 35090 172.19.0.3 80
+---MnhGS6vL---B--
+GET /?q=%27%20OR%20%271%27=%271 HTTP/1.1
+Host: localhost:8080
+User-Agent: curl/8.7.1
+Accept: */*
+
+---MnhGS6vL---D--
+
+---MnhGS6vL---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.25.5</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---MnhGS6vL---F--
+HTTP/1.1 403
+Server: nginx/1.25.5
+Date: Tue, 09 Dec 2025 16:47:50 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: keep-alive
+
+---MnhGS6vL---H--
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Rx' with parameter `(\'|\b(union|select|insert|update|delete|drop|or)\b)' against variable `ARGS:q' (Value: `' OR '1'='1' ) [file "/etc/nginx/modsec_rules/rules/sql_injection.conf"] [line "1"] [id "1000001"] [rev ""] [msg "SQL Injection detected (Quotes/Operators)"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "localhost"] [uri "/"] [unique_id "176529887037.904340"] [ref "o0,1o0,1v8,11"]
+
+---MnhGS6vL---I--
+
+---MnhGS6vL---J--
+
+---MnhGS6vL---Z--
+
+---Og5lsyoa---A--
+[09/Dec/2025:16:48:10 +0000] 176529889061.873364 192.168.65.1 64519 172.19.0.3 80
+---Og5lsyoa---B--
+GET /?q=%27%20OR%20%271%27=%271 HTTP/1.1
+Host: localhost:8080
+User-Agent: curl/8.7.1
+Accept: */*
+
+---Og5lsyoa---D--
+
+---Og5lsyoa---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.25.5</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---Og5lsyoa---F--
+HTTP/1.1 403
+Server: nginx/1.25.5
+Date: Tue, 09 Dec 2025 16:48:10 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: keep-alive
+
+---Og5lsyoa---H--
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Rx' with parameter `(\'|\b(union|select|insert|update|delete|drop|or)\b)' against variable `ARGS:q' (Value: `' OR '1'='1' ) [file "/etc/nginx/modsec_rules/rules/sql_injection.conf"] [line "1"] [id "1000001"] [rev ""] [msg "SQL Injection detected (Quotes/Operators)"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "localhost"] [uri "/"] [unique_id "176529889061.873364"] [ref "o0,1o0,1v8,11"]
+
+---Og5lsyoa---I--
+
+---Og5lsyoa---J--
+
+---Og5lsyoa---Z--
+
+---a2FgAtAM---A--
+[09/Dec/2025:16:48:32 +0000] 176529891222.629713 192.168.65.1 65106 172.19.0.3 80
+---a2FgAtAM---B--
+GET /?name=<script>alert(1)</script> HTTP/1.1
+Host: localhost:8080
+User-Agent: curl/8.7.1
+Accept: */*
+
+---a2FgAtAM---D--
+
+---a2FgAtAM---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.25.5</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---a2FgAtAM---F--
+HTTP/1.1 403
+Server: nginx/1.25.5
+Date: Tue, 09 Dec 2025 16:48:32 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: keep-alive
+
+---a2FgAtAM---H--
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Rx' with parameter `(<script|%3Cscript)' against variable `REQUEST_URI' (Value: `/?name=<script>alert(1)</script>' ) [file "/etc/nginx/modsec_rules/rules/xss.conf"] [line "1"] [id "1000002"] [rev ""] [msg "XSS attack detected"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "localhost"] [uri "/"] [unique_id "176529891222.629713"] [ref "o0,7o0,7v11,25o7,7o7,7v4,32"]
+
+---a2FgAtAM---I--
+
+---a2FgAtAM---J--
+
+---a2FgAtAM---Z--
+
+---tUCNzInJ---A--
+[09/Dec/2025:16:48:47 +0000] 176529892763.959083 192.168.65.1 62442 172.19.0.3 80
+---tUCNzInJ---B--
+GET /?cmd=$(whoami) HTTP/1.1
+Host: localhost:8080
+User-Agent: curl/8.7.1
+Accept: */*
+
+---tUCNzInJ---D--
+
+---tUCNzInJ---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.25.5</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---tUCNzInJ---F--
+HTTP/1.1 403
+Server: nginx/1.25.5
+Date: Tue, 09 Dec 2025 16:48:47 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: keep-alive
+
+---tUCNzInJ---H--
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Rx' with parameter `(\$\(.*\)|`.*`|;.*rm\s|-o|;.*curl|;.*wget)' against variable `REQUEST_URI' (Value: `/?cmd=$(whoami)' ) [file "/etc/nginx/modsec_rules/rules/rce.conf"] [line "1"] [id "1000003"] [rev ""] [msg "Potential command injection detected"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "localhost"] [uri "/"] [unique_id "176529892763.959083"] [ref "o0,9o0,9v10,9o6,9o6,9v4,15"]
+
+---tUCNzInJ---I--
+
+---tUCNzInJ---J--
+
+---tUCNzInJ---Z--
+
